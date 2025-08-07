@@ -3,13 +3,13 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=andymelone&label=Profile%20views&color=0e75b6&style=flat" alt="andymelone" /> </p>
 
-- 🔭 I’m currently working on **Inventory Management Application with DevOps Approach**
+- I’m currently working on **Inventory Management Application with DevOps Approach**
 
-- 🌱 I’m currently learning **CI/CD for Full-Stack Applications**
+-  I’m currently learning **CI/CD for Full-Stack Applications**
 
-- 👯 I’m looking to collaborate on **Full-stack applications with a DevOps focus**
+-  I’m looking to collaborate on **Full-stack applications with a DevOps focus**
 
-- 💬 Ask me about **DevOps Practices and Tools: Feel free to ask about CI/CD pipelines, infrastructure as code, Docker, Kubernetes, Terraform, AWS, GCP, and Azure. I'm happy to share my experience in automating infrastructure and building scalable systems. Full-stack JavaScript Development: Ask me about building web applications with React, Next.js, Node.js, Express, and NestJS. I can help with frontend, backend, and the full development lifecycle.**
+-  Ask me about **DevOps Practices and Tools: Feel free to ask about CI/CD pipelines, infrastructure as code, Docker, Kubernetes, Terraform, AWS, GCP, and Azure. I'm happy to share my experience in automating infrastructure and building scalable systems. Full-stack JavaScript Development: Ask me about building web applications with React, Next.js, Node.js, Express, and NestJS. I can help with frontend, backend, and the full development lifecycle.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
